@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>Local prameters</h1>
+   <button type="button" onclick="f1()">Click here</button>
+   <p id="id1"></p>
+   <p id="id2"></p>
+   <p id="id3"></p>
+   <script>
+var x=10;         //global
+function f1(){
+var y=5;          //local
+sum=x+y;
+    document.getElementById("id1").innerHTML="Sum:"+ sum;
+}
+    document.getElementById("id2").innerHTML ="x:" + x;
+    document.getElementById("id3").innerHTML ="y:" + y;   //not printed because local var
+
+
+
+
+
+
+   </script>
+</body>
+</html>
